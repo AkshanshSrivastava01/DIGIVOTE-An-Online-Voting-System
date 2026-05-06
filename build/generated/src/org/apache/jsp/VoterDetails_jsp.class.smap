@@ -1,0 +1,18 @@
+SMAP
+VoterDetails_jsp.java
+JSP
+*S JSP
+*F
++ 0 VoterDetails.jsp
+VoterDetails.jsp
+*L
+5,42:45
+48,17:88
+64,134:105
+198,30:240
+227,3:270
+230,10:273,3
+240,3:303
+242,7:306
+248,26:313
+*E
